@@ -33,6 +33,8 @@ Products I have worked on as an engineer:
 
 | Project | What it is |
 | --- | --- |
+| [riung-go](https://github.com/riung-app/riung-go) | Go package for Riung Space |
+| [riung-flutter](https://github.com/riung-app/riung-flutter) | Ready-made Flutter screens for a Riung space, served through your own backend |
 | [next-architecture](https://github.com/ItPohgero/next-architecture) | Next.js project architecture starter |
 | [jiplak](https://github.com/ItPohgero/jiplak) | Pixel-perfect skeleton loading screens, auto-captured from your real React UI |
 | [flyonce](https://github.com/ItPohgero/flyonce) | TypeScript library for single flight operations with caching support |
